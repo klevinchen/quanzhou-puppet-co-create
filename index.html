@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5efe5">
+  <meta name="description" content="让观众共创泉州提线木偶故事，让灵感走上舞台。">
+  <title>偶遇 · 泉州木偶共创</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700;800&family=Noto+Serif+SC:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="announcement"><span class="announcement-dot"></span>第 01 期共创正在征集　·　用你的故事，开启下一出木偶戏</div>
+  <header class="site-header">
+    <a class="brand" href="#" data-page="home" aria-label="偶遇首页">
+      <span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>
+      <span><strong>偶遇</strong><small>泉州木偶共创</small></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="打开导航" aria-expanded="false">☰</button>
+    <nav class="main-nav" aria-label="主导航">
+      <button class="nav-link active" data-page="home">首页</button>
+      <button class="nav-link" data-page="community">共创故事</button>
+      <button class="nav-link" data-page="workshop">AI 剧本工坊</button>
+      <button class="nav-link" data-page="theater">木偶剧场</button>
+    </nav>
+    <div class="header-actions">
+      <button class="profile-button" data-action="my-submissions" title="我的投稿"><span class="avatar">偶</span><span>我的投稿</span></button>
+      <button class="button button-primary header-submit" data-page="submit">我要投稿 <span>↗</span></button>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="site-footer">
+    <div class="footer-brand"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><div><strong>偶遇</strong><small>让泉州故事，走上木偶舞台</small></div></div>
+    <p>一个面向大学生赛事展示的共创原型。AI生成内容为演示草稿，正式演出需经木偶戏专业人员审核。</p>
+    <span>泉州 · 提线木偶戏 · AI 共创</span>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+  <div class="modal-backdrop" id="modal" hidden>
+    <section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <button class="modal-close" data-action="close-modal" aria-label="关闭">×</button>
+      <div id="modal-content"></div>
+    </section>
+  </div>
+  <script src="app.js" defer></script>
+</body>
+</html>
